@@ -28,7 +28,7 @@
 
     <p>Title:
       <input type="text" th:field="*{title}" placeholder="Title"
-             class="form-control mb-4 w-25">
+             class="form-control mb-4 w-25" required>
     </p>
 
     <p>ISBN:
@@ -43,7 +43,7 @@
     </p>
 
     <p>Page number:
-      <input type="text" th:field="*{numPage}" placeholder="Page number"
+      <input type="number" th:field="*{numPage}" placeholder="Page number"
              class="form-control mb-4 w-25">
     </p>
 

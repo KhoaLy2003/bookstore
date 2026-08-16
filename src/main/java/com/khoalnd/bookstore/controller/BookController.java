@@ -15,10 +15,10 @@ import java.util.Date;
 import java.util.List;
 import java.util.Optional;
 
-@Controller
+@RestController
 @RequestMapping("/books")
 public class BookController {
-
+    
     private BookRepository bookRepository;
 
     private BookLanguageRepository bookLanguageRepository;
@@ -34,6 +34,11 @@ public class BookController {
         model.addAttribute("books", list);
 
         return "books/book-list";
+    }
+
+    @GetMapping("/get")
+    public List<Book> getBooks() {
+        return bookRepository.findAll();
     }
 
     @GetMapping("/showFormForUpdate")
